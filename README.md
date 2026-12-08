@@ -28,6 +28,17 @@ I'm a **Data Analyst from Sirohi, Rajasthan** who enjoys turning messy data into
 
 ---
 
+## Featured Projects
+
+- **[Retail Analytics SQL](https://github.com/jayesh-analytics/Retail_Analytic_SQL)** | SQL · Data cleaning · Inventory analysis
+  Used SQL to find a pricing error that inflated raw sales totals by more than $184,000, then analyzed inventory overstock and stockout risks.
+- **[Customer Shopping Behavior](https://github.com/jayesh-analytics/customer_behavior_analysis)** | Python · MySQL · Power BI
+  Analyzed 3,900 shopping transactions to compare discount use, repeat purchases, and subscriptions, then visualized the findings in Power BI.
+- **[PhonePe Power BI Dashboard](https://github.com/jayesh-analytics/Phone-pe-power-BI)** | Power BI · DAX · Star schema
+  Built a payments dashboard to track transaction volume, success rates, and month-over-month trends, with drill-through views by service and user segment.
+
+---
+
 ## 🤖 AI & Data Analytics Achievements
 
 - ✅ **Tata Virtual Internship (Forage):** AI-driven collections strategy using GenAI and EDA to predict credit card delinquency
