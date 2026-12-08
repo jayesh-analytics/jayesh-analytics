@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Jayesh%20Suthar&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Analyst%20%7C%20SQL%20%C2%B7%20Python%20%C2%B7%20Power%20BI%20%C2%B7%20GenAI&descAlignY=60&descSize=18" alt="Jayesh Suthar banner" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=800&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Turning+raw+data+into+business+decisions;SQL+%7C+Python+%7C+Power+BI+%7C+Tableau+%7C+Excel;Building+AI-assisted+analytics+workflows;Open+to+Data+Analyst+%2F+MIS+%2F+BI+%2F+AI+roles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=800&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Data%20Analyst%20%7C%20Power%20BI%20Dashboards%20%7C%20AI%20Automation%20with%20n8n" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -19,7 +19,7 @@
 
 ## 👋 About Me
 
-I'm a **Data Analyst from Sirohi, Rajasthan** who enjoys turning messy data into clear, decision-ready insights. I trained through a **6-month Data Analytics & GenAI bootcamp at Coding Ninjas** and hold a **B.Sc. in Chemistry**, which gave me a structured, experiment-driven way of thinking that I now apply to data.
+I use SQL, Python, and Power BI to turn messy data into dashboards that answer business questions. I also build AI-powered workflows in n8n to automate repetitive work, like organizing documents and turning them into actionable Slack updates.
 
 - 📊 I build **dashboards and data models** in Power BI and Tableau (Star Schema, DAX)
 - 🗄️ I write **SQL and Python (pandas)** for cleaning, EDA and analysis
