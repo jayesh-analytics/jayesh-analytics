@@ -19,7 +19,7 @@
 
 ## 👋 About Me
 
-I use SQL, Python, and Power BI to turn messy data into dashboards that answer business questions. I also build AI-powered workflows in n8n to automate repetitive work, like organizing documents and turning them into actionable Slack updates.
+I use SQL, Python, and Power BI to turn messy data into dashboards that answer business questions. I also build AI-powered data analyst agents in n8n that flag data quality issues and automate repetitive cleaning steps, so I can spend less time preparing data and more time analyzing it.
 
 - 📊 I build **dashboards and data models** in Power BI and Tableau (Star Schema, DAX)
 - 🗄️ I write **SQL and Python (pandas)** for cleaning, EDA and analysis
