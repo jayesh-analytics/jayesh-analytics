@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Jayesh%20Suthar&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Analyst%20%7C%20SQL%20%C2%B7%20Python%20%C2%B7%20Power%20BI%20%C2%B7%20GenAI&descAlignY=60&descSize=18" alt="Jayesh Suthar banner" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=800&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Data%20Analyst%20%7C%20Power%20BI%20Dashboards%20%7C%20AI%20Automation%20with%20n8n" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=800&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Data%20Analyst%20%7C%20SQL%20%E2%80%A2%20Power%20BI;AI%20Automation%20with%20n8n" alt="Typing SVG" />
 </a>
 
 <br/>
