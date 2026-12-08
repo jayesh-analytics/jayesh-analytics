@@ -28,6 +28,12 @@ I'm a **Data Analyst from Sirohi, Rajasthan** who enjoys turning messy data into
 
 ---
 
+## Featured Projects
+
+- **[Retail Analytics SQL](https://github.com/jayesh-analytics/Retail_Analytic_SQL)**: Used SQL to find a pricing error that inflated raw sales totals by more than $184,000.
+
+---
+
 ## 🤖 AI & Data Analytics Achievements
 
 - ✅ **Tata Virtual Internship (Forage):** AI-driven collections strategy using GenAI and EDA to predict credit card delinquency
