@@ -1,91 +1,57 @@
-<!-- ===================== HEADER ===================== -->
-<div align="center">
+# Jayesh Suthar
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Jayesh%20Suthar&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Analyst%20%7C%20SQL%20%C2%B7%20Python%20%C2%B7%20Power%20BI%20%C2%B7%20GenAI&descAlignY=60&descSize=18" alt="Jayesh Suthar banner" />
+**Data Analyst | Business Intelligence & AI Automation**
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=800&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Data%20Analyst%20%7C%20SQL%20%E2%80%A2%20Power%20BI;AI%20Automation%20with%20n8n" alt="Typing SVG" />
-</a>
+I use SQL, Python, and Power BI to understand customer behavior, and build AI workflows that check data quality and automate reporting.
 
-<br/>
+[LinkedIn](https://www.linkedin.com/in/jayesh-suthar-dev/) · [Data Analytics Portfolio](https://jayesh-analytics.github.io/) · [AI Portfolio on WsCube Tech](https://www.wscubetech.com/portfolio/ai-programs/jayesh-4q92032) · [Email](mailto:sutharjayesh607@gmail.com)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jayesh-suthar-dev/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2C5364?style=for-the-badge&logo=githubpages&logoColor=white)](https://jayesh-analytics.github.io/)
-[![Email](https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sutharjayesh607@gmail.com)
+## About me
 
-</div>
+I build data models and dashboards for questions about conversion, retention, and repeat purchases.  
+I write SQL to define metrics and use Python to check the results before they go into a report.  
+I also design chat-based AI assistants and n8n workflows that delegate analytical tasks, summarize findings, and deliver reports.
 
----
+## Featured projects
 
-## 👋 About Me
+### [Product Analytics Intelligence](https://github.com/jayesh-analytics/Product-Analytics-Intelligence)
 
-I use SQL, Python, and Power BI to turn messy data into dashboards that answer business questions. I also build AI-powered data analyst agents in n8n that flag data quality issues and automate repetitive cleaning steps, so I can spend less time preparing data and more time analyzing it.
+Where do shoppers leave the purchase funnel, and do they come back? I used PostgreSQL to link views, carts, and purchases in order, then measured day 1, 7, and 30 retention. The public project uses synthetic data and includes metric definitions, DAX measures, and dashboard views.
 
-- 📊 I build **dashboards and data models** in Power BI and Tableau (Star Schema, DAX)
-- 🗄️ I write **SQL and Python (pandas)** for cleaning, EDA and analysis
-- 🤖 I use **GenAI and AI-assisted dev environments** to speed up analysis, documentation and prototyping
-- 🎯 **Looking for:** Data Analyst · MIS Executive · BI Analyst · AI Data Analyst · Prompt Engineer · AI Automation Specialist roles
+### [RAG Reliability Studio](https://github.com/jayesh-analytics/rag-reliability-studio)
 
----
+Can a source actually support an AI-generated answer? This application lets a reviewer compare two answers against the same evidence, inspect the passages behind each finding, and independently check numerical claims. Reports can be exported as PDF or JSON.
 
-## Featured Projects
+### [Customer Shopping Behavior Analysis](https://github.com/jayesh-analytics/customer_behavior_analysis)
 
-- **[Retail Analytics SQL](https://github.com/jayesh-analytics/Retail_Analytic_SQL)** | SQL · Data cleaning · Inventory analysis
-  Used SQL to find a pricing error that inflated raw sales totals by more than $184,000, then analyzed inventory overstock and stockout risks.
-- **[Customer Shopping Behavior](https://github.com/jayesh-analytics/customer_behavior_analysis)** | Python · MySQL · Power BI
-  Analyzed 3,900 shopping transactions to compare discount use, repeat purchases, and subscriptions, then visualized the findings in Power BI.
-- **[PhonePe Power BI Dashboard](https://github.com/jayesh-analytics/Phone-pe-power-BI)** | Power BI · DAX · Star schema
-  Built a payments dashboard to track transaction volume, success rates, and month-over-month trends, with drill-through views by service and user segment.
+I cleaned 3,900 shopping transactions in Python, queried them in MySQL, and built a Power BI dashboard to explore discounts, subscriptions, and repeat purchases. One finding worth investigating was that discounted orders averaged $59.28, compared with $60.13 for full-price orders.
 
----
+## AI agents & workflow automation
 
-## 🤖 AI & Data Analytics Achievements
+- **AnalyticsPilot · Data Analyst workflow.** JavaScript counts missing values and duplicate rows and calculates descriptive statistics. Gemini turns that summary into a short report. The n8n workflow pairs a PDF summary with an Excel copy of the data for delivery through Gmail.
+- **Orchestrator Agent · Multi-agent assistant.** A chat request can involve SQL, Python analysis, KPI interpretation, or AI research. The n8n orchestrator passes context to the relevant specialists and combines their responses for chat and Slack. For a KPI-to-query request, the BI specialist defines the metric before the SQL specialist drafts the query.
 
-- ✅ **Tata Virtual Internship (Forage):** AI-driven collections strategy using GenAI and EDA to predict credit card delinquency
-- ✅ **Google Prompt Essentials**
-- ✅ **#IndiaRuns Vibe2Ship Hackathon** (Google for Developers × Coding Ninjas): "Code the AI" and "Pitch the Deck" tracks
-- ✅ **Coding Ninjas Data Analytics & GenAI Bootcamp** (6 months)
+## Skills & tools
 
-**AI Skills:** Generative AI · Prompt Engineering · LLMs · Custom GPTs / Claude Projects / Gemini Gems · AI Agents · AI Workflow Automation (n8n / Make) · RAG
+| Area | Skills and tools |
+| --- | --- |
+| Data analytics & BI | SQL (PostgreSQL, MySQL), Python (pandas), Excel, Power BI, DAX, Tableau, data modeling, funnel and cohort analysis |
+| AI & automation | Generative AI, large language models, prompt engineering, retrieval-augmented generation (RAG) evaluation, chat assistants, multi-agent routing, API integration, AI-assisted data analysis |
+| Developer workflow | Git, GitHub, VS Code, Codex, Claude Code project configuration, read-only GitHub MCP configuration |
 
----
+<img src="https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/openai.svg" width="18" height="18" alt="" /> ChatGPT &nbsp; · &nbsp; <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/claude-color.svg" width="18" height="18" alt="" /> Claude &nbsp; · &nbsp; <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/claudecode-color.svg" width="18" height="18" alt="" /> Claude Code &nbsp; · &nbsp; <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/gemini-color.svg" width="18" height="18" alt="" /> Google Gemini &nbsp; · &nbsp; <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/n8n-color.svg" width="18" height="18" alt="" /> n8n &nbsp; · &nbsp; <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/c71762f85b4eb965f369de91a1063cd5cebbd623/packages/static-svg/icons/codex-color.svg" width="18" height="18" alt="" /> Codex
 
-## 🛠️ Languages and Tools
+## Professional development
 
-<div align="center">
+**Tata iQ · GenAI Powered Data Analytics Job Simulation (Forage).** I explored credit delinquency indicators and proposed a collections strategy for a simulated financial services client. [View the analysis and strategy deck](https://github.com/jayesh-analytics/tata-data-analytics-internship)
 
-**Data & Analytics**
+## Roles I’m looking for
 
-<img src="https://skillicons.dev/icons?i=py,mysql,sqlite" alt="Python, MySQL, SQLite" />
-&nbsp;
-<img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" width="48" height="48" alt="Power BI" />
-&nbsp;
-<img src="https://img.icons8.com/color/48/microsoft-excel-2019.png" width="48" height="48" alt="Excel" />
-&nbsp;
-<img src="https://cdn.worldvectorlogo.com/logos/tableau-software.svg" width="48" height="48" alt="Tableau" />
+- **Analytics** — Data Analyst, Product Analyst, AI Analyst, AI-Enabled Data Analyst
+- **AI development & automation** — AI Automation Specialist, AI Agent Developer / AI Solutions Developer
 
-**Dev Workflow**
+## Let’s connect
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, VS Code" />
+If your team is investigating a product funnel, evaluating AI outputs, or automating an analytical workflow, I’d welcome a conversation.
 
-**AI Tools**
-
-<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
-<img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
-<img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
-<img src="https://img.shields.io/badge/Prompt%20Engineering-6E40C9?style=for-the-badge" alt="Prompt Engineering" />
-<img src="https://img.shields.io/badge/n8n%20%7C%20Make-learning-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n and Make" />
-
-</div>
-
----
-
-<div align="center">
-
-### 📬 Let's connect
-
-I'm open to **Data Analyst, MIS Executive, BI Analyst and AI roles** (AI Data Analyst, Prompt Engineer, AI Automation Specialist). If you're hiring or want to collaborate on a data project, reach out on [LinkedIn](https://www.linkedin.com/in/jayesh-suthar-dev/).
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,100:0F2027&height=100&section=footer" alt="footer" />
-
-</div>
+**Reach out** · [LinkedIn](https://www.linkedin.com/in/jayesh-suthar-dev/) · [Email](mailto:sutharjayesh607@gmail.com)
