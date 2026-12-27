@@ -54,13 +54,13 @@ I’m a **Data Analyst** working across **product analytics, business intelligen
 
 <p align="center"><strong>Development &amp; Workflow</strong><br />
   <a href="https://git-scm.com/"><img src="assets/git.png" width="44" alt="Git" title="Git" /></a>
-  <a href="https://github.com/"><img src="assets/github.png" width="44" alt="GitHub" title="GitHub" /></a>
+  <a href="https://github.com/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/github-light.png" /><img src="assets/github.png" width="44" alt="GitHub" title="GitHub" /></picture></a>
   <a href="https://code.visualstudio.com/"><img src="assets/vscode.png" width="44" alt="VS Code" title="VS Code" /></a>
   <a href="https://openai.com/codex/"><img src="assets/codex-color.png" width="44" alt="Codex" title="Codex" /></a>
 </p>
 
 <p align="center"><strong>AI &amp; Automation Tools</strong><br />
-  <a href="https://chatgpt.com/"><img src="assets/openai.png" width="44" alt="ChatGPT" title="ChatGPT" /></a>
+  <a href="https://chatgpt.com/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/openai-light.png" /><img src="assets/openai.png" width="44" alt="ChatGPT" title="ChatGPT" /></picture></a>
   <a href="https://claude.com/"><img src="assets/claude-color.png" width="44" alt="Claude" title="Claude" /></a>
   <a href="https://code.claude.com/"><img src="assets/claudecode-color.png" width="44" alt="Claude Code" title="Claude Code" /></a>
   <a href="https://devin.ai/"><img src="assets/devin.png" width="44" alt="Devin AI" title="Devin AI" /></a>
