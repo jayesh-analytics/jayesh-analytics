@@ -1,0 +1,66 @@
+name: Check profile images
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - 'assets/**'
+      - .github/workflows/profile-images.yml
+  pull_request:
+    paths:
+      - README.md
+      - 'assets/**'
+      - .github/workflows/profile-images.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check local image paths and alt text
+        run: |
+          python3 - <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+          from urllib.parse import urlsplit
+
+          class ProfileImages(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.images = set()
+                  self.errors = []
+
+              def handle_starttag(self, tag, attrs):
+                  if tag not in ("img", "source"):
+                      return
+                  fields = dict(attrs)
+                  if tag == "img" and not (fields.get("alt") or "").strip():
+                      self.errors.append(f"Missing alt text at line {self.getpos()[0]}")
+                  key = "srcset" if tag == "source" else "src"
+                  for entry in (fields.get(key) or "").split(","):
+                      if not entry.strip():
+                          self.errors.append(f"Missing {key} at line {self.getpos()[0]}")
+                          continue
+                      url = urlsplit(entry.split()[0])
+                      if url.scheme or url.netloc:
+                          continue
+                      path = Path(url.path)
+                      if path.is_absolute() or ".." in path.parts or not path.is_file() or not path.stat().st_size:
+                          self.errors.append(f"Invalid or empty image at line {self.getpos()[0]}")
+                      else:
+                          self.images.add(path)
+
+          parser = ProfileImages()
+          parser.feed(Path("README.md").read_text(encoding="utf-8"))
+          parser.close()
+          if parser.errors:
+              raise SystemExit("\n".join(parser.errors))
+          print(f"Verified {len(parser.images)} local images.")
+          PY
